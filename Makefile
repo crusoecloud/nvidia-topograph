@@ -54,7 +54,7 @@ fmt:
 
 .PHONY: vet
 vet:
-	@mise exec -- go vet ./...
+	go vet ./...
 
 .PHONY: lint
 lint:

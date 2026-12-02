@@ -14,8 +14,7 @@
 #   * The CMK revision N auto-increments: the job queries GHCR for the highest
 #     existing <version>-cmk.N tag and publishes the next one.
 #   * Image is published as :<version>-cmk.N and :latest, e.g. :0.1.0-cmk.3.
-# On other branches / merge requests, build_image validates the multi-arch build
-# without pushing.
+# On merge requests, build_image validates the multi-arch build without pushing.
 #
 # Required CI/CD variables (configured in GitLab project settings):
 #   GHCR_USERNAME - GitHub username the PAT was generated from
