@@ -3,52 +3,42 @@
 lockfile_version = 4
 
 [[tools.go]]
-version = "1.24.7"
+version = "1.27.5"
 backend = "core:go"
-specifiers = ["1.24.7"]
+specifiers = ["1.27.5"]
 
 [tools.go."platforms.linux-arm64"]
-checksum = "sha256:fd2bccce882e29369f56c86487663bb78ba7ea9e02188a5b0269303a0c3d33ab"
-url = "https://dl.google.com/go/go1.24.7.linux-arm64.tar.gz"
+checksum = "sha256:6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb"
+url = "https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz"
 
 [tools.go."platforms.linux-arm64-musl"]
-checksum = "sha256:fd2bccce882e29369f56c86487663bb78ba7ea9e02188a5b0269303a0c3d33ab"
-url = "https://dl.google.com/go/go1.24.7.linux-arm64.tar.gz"
+checksum = "sha256:6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb"
+url = "https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz"
 
 [tools.go."platforms.linux-x64"]
-checksum = "sha256:da18191ddb7db8a9339816f3e2b54bdded8047cdc2a5d67059478f8d1595c43f"
-url = "https://dl.google.com/go/go1.24.7.linux-amd64.tar.gz"
+checksum = "sha256:174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
+url = "https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz"
 
 [tools.go."platforms.linux-x64-musl"]
-checksum = "sha256:da18191ddb7db8a9339816f3e2b54bdded8047cdc2a5d67059478f8d1595c43f"
-url = "https://dl.google.com/go/go1.24.7.linux-amd64.tar.gz"
+checksum = "sha256:174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
+url = "https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz"
 
 [tools.go."platforms.macos-arm64"]
-checksum = "sha256:d06bad763f8820d3e29ee11f2c0c71438903c007e772a159c5760a300298302e"
-url = "https://dl.google.com/go/go1.24.7.darwin-arm64.tar.gz"
+checksum = "sha256:fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0"
+url = "https://dl.google.com/go/go1.27.5.darwin-arm64.tar.gz"
 
 [tools.go."platforms.macos-x64"]
-checksum = "sha256:138b6be2138e83d2c90c23d3a2cc94fcb11864d8db0706bb1d1e0dde744dc46a"
-url = "https://dl.google.com/go/go1.24.7.darwin-amd64.tar.gz"
+checksum = "sha256:830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597"
+url = "https://dl.google.com/go/go1.27.5.darwin-amd64.tar.gz"
 
 [tools.go."platforms.windows-x64"]
-checksum = "sha256:453873081af26fc7fb09710b1187dbc940b8179a4dd59b30e67b4ffa6fb57237"
-url = "https://dl.google.com/go/go1.24.7.windows-amd64.zip"
+checksum = "sha256:d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847"
+url = "https://dl.google.com/go/go1.27.5.windows-amd64.zip"
 
 [[tools."go:github.com/boumenot/gocover-cobertura"]]
 version = "1.4.0"
 backend = "go:github.com/boumenot/gocover-cobertura"
 specifiers = ["1.4.0"]
-
-[[tools."go:github.com/vearutop/gocovdiff"]]
-version = "1.4.2"
-backend = "go:github.com/vearutop/gocovdiff"
-specifiers = ["latest"]
-
-[[tools."go:go.abhg.dev/doc2go"]]
-version = "0.12.2"
-backend = "go:go.abhg.dev/doc2go"
-specifiers = ["v0.12.2"]
 
 [[tools.golangci-lint]]
 version = "2.15.0"
@@ -100,10 +90,7 @@ provenance = "github-attestations"
 [[tools.gotestsum]]
 version = "1.13.0"
 backend = "aqua:gotestyourself/gotestsum"
-specifiers = [
-    "1.13.0",
-    "latest",
-]
+specifiers = ["1.13.0"]
 
 [tools.gotestsum."platforms.linux-arm64"]
 checksum = "sha256:7644a4c5cd1bb978d56245aeab25a586ac5ac62adebed20a399548867c13499d"
