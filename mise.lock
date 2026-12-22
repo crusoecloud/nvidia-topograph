@@ -36,19 +36,9 @@ checksum = "sha256:453873081af26fc7fb09710b1187dbc940b8179a4dd59b30e67b4ffa6fb57
 url = "https://dl.google.com/go/go1.24.7.windows-amd64.zip"
 
 [[tools."go:github.com/boumenot/gocover-cobertura"]]
-version = "1.4.0"
+version = "1.6.0"
 backend = "go:github.com/boumenot/gocover-cobertura"
-specifiers = ["1.4.0"]
-
-[[tools."go:github.com/vearutop/gocovdiff"]]
-version = "1.4.2"
-backend = "go:github.com/vearutop/gocovdiff"
-specifiers = ["latest"]
-
-[[tools."go:go.abhg.dev/doc2go"]]
-version = "0.12.2"
-backend = "go:go.abhg.dev/doc2go"
-specifiers = ["v0.12.2"]
+specifiers = ["v1.6.0"]
 
 [[tools.golangci-lint]]
 version = "2.15.0"
@@ -100,10 +90,7 @@ provenance = "github-attestations"
 [[tools.gotestsum]]
 version = "1.13.0"
 backend = "aqua:gotestyourself/gotestsum"
-specifiers = [
-    "1.13.0",
-    "latest",
-]
+specifiers = ["1.13.0"]
 
 [tools.gotestsum."platforms.linux-arm64"]
 checksum = "sha256:7644a4c5cd1bb978d56245aeab25a586ac5ac62adebed20a399548867c13499d"
